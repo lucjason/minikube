@@ -87,6 +87,12 @@ Delete deployment
 kubectl delete deployment hello-minikube
 ```
 
+Scale deployment
+
+```bash
+kubectl scale deployment hello-minikube --replicas=2
+```
+
 
 ## Notes
 
